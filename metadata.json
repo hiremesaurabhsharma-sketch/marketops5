@@ -1,0 +1,6 @@
+{
+  "name": "MarketOps Website Builder",
+  "description": "An interactive and complete website builder for small businesses to design, customize, and preview their Service, About Us, Case Study, and Contact Us pages with real-time editing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
